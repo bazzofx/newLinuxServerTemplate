@@ -19,3 +19,6 @@ sudo apt install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin d
 #Start and Enable Docker
 sudo systemctl start docker
 sudo systemctl enable docker
+
+# Instlal Docker Compose
+sudo apt install docker-compose -y
